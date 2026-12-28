@@ -1,0 +1,35 @@
+{
+  "lake": {
+    "name": "Lake Clinic",
+    "roles": [
+      "Doctor",
+      "Clinic",
+      "Lab"
+    ],
+    "kind": "Clinic"
+  },
+  "city": {
+    "name": "City Hospital",
+    "roles": [
+      "Doctor",
+      "Clinic",
+      "Lab"
+    ],
+    "kind": "Hospital"
+  },
+  "grove": {
+    "name": "Grove Family Practice",
+    "roles": [
+      "Doctor",
+      "Clinic"
+    ],
+    "kind": "Clinic"
+  },
+  "river": {
+    "name": "River Diagnostics",
+    "roles": [
+      "Lab"
+    ],
+    "kind": "Lab"
+  }
+}

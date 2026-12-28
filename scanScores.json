@@ -1,0 +1,18 @@
+{
+  "chest": {
+    "Atelectasis": 0.1563,
+    "Cardiomegaly": 0.0044,
+    "Consolidation": 0.0098,
+    "Edema": 0.0231,
+    "Pleural effusion": 0.0755
+  },
+  "bone": {
+    "score": 0.9952,
+    "boxes": 2,
+    "review": false
+  },
+  "sha256": [
+    "a43431b089a6dfab031c10eceef6c821e4f326913bf9015f73f4a1f0446d2be1",
+    "6f6a5591eb4eb68e5dfabe197a8705fe185a4b1115446f65900356203764d0a8"
+  ]
+}

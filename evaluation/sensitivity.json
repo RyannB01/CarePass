@@ -1,0 +1,39 @@
+{
+  "previous": -0.7652595154599395,
+  "cut": -1.9447205066680908,
+  "score": 0.12513017654418945,
+  "validation": {
+    "auc": 0.7703481803803235,
+    "positives": 249,
+    "total": 800,
+    "standard": {
+      "sensitivity": 0.6827309236947792,
+      "specificity": 0.7386569872958257,
+      "tp": 170,
+      "fp": 144
+    },
+    "sensitive": {
+      "sensitivity": 0.8514056224899599,
+      "specificity": 0.4827586206896552,
+      "tp": 212,
+      "fp": 285
+    }
+  },
+  "nih": {
+    "auc": 0.7291684076724475,
+    "positives": 121,
+    "total": 2000,
+    "standard": {
+      "sensitivity": 0.47107438016528924,
+      "specificity": 0.8249068653539117,
+      "tp": 57,
+      "fp": 329
+    },
+    "sensitive": {
+      "sensitivity": 0.8016528925619835,
+      "specificity": 0.5242150079829697,
+      "tp": 97,
+      "fp": 894
+    }
+  }
+}
